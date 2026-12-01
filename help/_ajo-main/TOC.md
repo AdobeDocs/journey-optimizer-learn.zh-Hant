@@ -3,9 +3,9 @@ user-guide-title: Journey Optimizer 教學課程
 user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: 這些是 Journey Optimizer 教學課程。
 auto-video-transcripts: true
-source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
+source-git-commit: bd7ef4d89a72dcea0cb04a8518bb68bb78980e2c
 workflow-type: tm+mt
-source-wordcount: '1605'
+source-wordcount: '1601'
 ht-degree: 99%
 ---
 
@@ -14,7 +14,6 @@ ht-degree: 99%
 + [Journey Optimizer 教學課程](/help/_ajo-main/overview.md)
 + Journey Optimizer 簡介 {#introduction-to-journey-optimizer}
   + [Journey Optimizer – 概觀](/help/introduction/journey-optimizer-overview.md)
-  + {hide-from-toc}[Journey Optimizer 簡介](/help/introduction/introduction.md)
   + [主要功能](/help/introduction/key-capabilities.md)
   + [角色和使用者介面](/help/introduction/roles-and-the-user-interface-feature-video.md)
   + {hide-from-toc}[架構](/help/introduction/architecture.md)
