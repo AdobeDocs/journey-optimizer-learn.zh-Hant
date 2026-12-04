@@ -43,4 +43,4 @@ ht-degree: 0%
 
 建立個人化AI最佳化模型和規則型排名公式，然後將您的優惠收藏、適用規則和排名方法彙整至可重複使用的選取策略中。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508726/?captions=chi_hant&learn=on&enablevpops)
