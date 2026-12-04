@@ -1,12 +1,11 @@
 ---
 title: 練習3 — 建立排名方法和選取策略
-description: 建立個人化AI最佳化模型和規則型排名公式，然後將您的優惠收藏、適用規則和排名方法彙整至可重複使用的選取策略中。
-feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration:
-last-substantial-update: 2026-11-20
+description: 建立AI最佳化模型和排名公式，然後將優惠、適用規則和排名結合到可重複使用的選擇策略中。
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 459
+last-substantial-update: 2026-12-04
 jira: KT-23210
 index: false
 recommendations: noCatalog, noDisplay
@@ -34,9 +33,9 @@ level_v2:
 topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 02a0931f8d9ae06241d6f78cee47c61ba70bd2bb
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '72'
+source-wordcount: '65'
 ht-degree: 0%
 ---
 
@@ -44,4 +43,4 @@ ht-degree: 0%
 
 建立個人化AI最佳化模型和規則型排名公式，然後將您的優惠收藏、適用規則和排名方法彙整至可重複使用的選取策略中。
 
->[!VIDEO](https://video.tv.adobe.com/v/3508726/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3508717/?learn=on&enablevpops)

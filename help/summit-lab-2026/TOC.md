@@ -1,8 +1,9 @@
 ---
 user-guide-title: 適用於Adobe Journey Optimizer中網頁體驗的AI支援決策
 user-guide-description: 在本實驗中，您將學習如何使用Adobe Journey Optimizer建構決策系統。 您可以設定邏輯，結合財務設定檔和即時動作，找出最適合每位客戶的產品選件，然後透過網頁橫幅和簡訊穩定部署。
-role: User
-level: Beginner,Intermediate
+role: Developer, User
+level: Intermediate
+doc-type: Tutorial
 breadcrumb-title: ai-powered-decisioning-for-web-experiences
 breadcrumb-url: /docs/journey-optimizer-learn/summit-labs/ai-powered-decisioning-for-web-experiences/introduction
 auto-video-transcripts: true
@@ -21,16 +22,15 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 690bace76fc718e0892ed4bf54a15b0ff6b4d2ac
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '116'
+source-wordcount: '111'
 ht-degree: 0%
 ---
 
 # 適用於Web體驗的AI支援決策 {#ai-powered-decisioning-for-web-experiences}
 
 + [簡介](/help/summit-lab-2026/introduction.md)
-+ [設定實驗室環境](/help/summit-lab-2026/set-up-the-lab-environment.md)
 + [練習1 — 體驗客戶歷程](/help/summit-lab-2026/exercise-1-experience-the-customer-journey.md)
 + [講座1 — 體驗決策如何運作](/help/summit-lab-2026/lecture-1-how-experience-decisioning-works.md)
 + [練習2 — 深入瞭解 — 優惠、集合和決定規則](/help/summit-lab-2026/exercise-2-under-the-hood.md)
