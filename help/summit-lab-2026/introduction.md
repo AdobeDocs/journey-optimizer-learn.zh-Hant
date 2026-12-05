@@ -1,11 +1,11 @@
 ---
-title: 適用於Adobe Journey Optimizer中網頁體驗的AI支援決策 — 簡介
-description: 瞭解如何使用Adobe Journey Optimizer建構決策系統。 設定邏輯以識別最適合每位客戶的產品選件，考量財務設定檔和即時動作，然後透過網頁橫幅和簡訊穩定部署。
+title: Adobe Journey Optimizer網頁決策 — 簡介
+description: 瞭解如何在Adobe Journey Optimizer中建置決策工作流程，以選取個人化產品優惠方案，並透過網頁橫幅和簡訊傳遞。
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
+role: Developer, User
+level: Intermediate
 doc-type: Tutorial
-duration: 168
+duration: 169
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21181
 autotag-review: '2026-05-12T17:43:19.265Z'
@@ -34,9 +34,9 @@ level_v2:
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '135'
+source-wordcount: '161'
 ht-degree: 0%
 ---
 
@@ -48,4 +48,8 @@ ht-degree: 0%
 
 >[!VIDEO](https://video.tv.adobe.com/v/3489069/?captions=chi_hant&learn=on&enablevpops)
 
-在[這裡](https://adobelabs.dev/developers/l610/)檢視活頁簿。
+在[這裡](https://adobelabs.dev/events/summit26/developers/l610/)檢視Summit實驗室活頁簿。
+
+>[!NOTE]
+>
+>本教學課程中使用的實驗室環境僅在即時Summit工作階段中提供。 使用Summit Lab活頁簿作為參考，以瞭解工作流程。 您可能無法重現自己環境中的每個步驟。

@@ -3,10 +3,10 @@ user-guide-title: Journey Optimizer 教學課程
 user-guide-breadcrumb: Journey Optimizer Learn
 user-guide-description: 這些是 Journey Optimizer 教學課程。
 auto-video-transcripts: true
-source-git-commit: bd7ef4d89a72dcea0cb04a8518bb68bb78980e2c
+source-git-commit: b2e6c25d304a0f2f36e8661134514db8e069af3a
 workflow-type: tm+mt
-source-wordcount: '1601'
-ht-degree: 99%
+source-wordcount: '1651'
+ht-degree: 96%
 ---
 
 # Journey Optimizer 教學課程 {#tutorials}
@@ -188,6 +188,7 @@ ht-degree: 99%
     + 從外部觸發程序和互動觸發決策 {#trigger}
       + [在提交表單時觸發歷程](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/trigger-journey-on-form-submission/introduction){target="_blank"}
       + [以即時天氣資料個人化產品建議](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction){target="_blank"}
+    + [適用於Adobe Journey Optimizer中網頁體驗的AI支援決策（教學課程）](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
   + 決策管理 {#decision-management}
     + [決策管理簡介](/help/decision-management/introduction-to-decision-management.md)
     + [決策管理功能示範](/help/decision-management/demo-of-decision-management-capabilities.md)
@@ -280,5 +281,6 @@ ht-degree: 99%
   + Summit Labs {#summit-labs}
     + [透過 Adobe Journey Optimizer (2024) 建立個人化行動時刻](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/build-personalized-mobile-moments/lab-overview){target="_blank"}
     + [請在 Adobe Journey Optimizer (2025 年版) 中，將協調流程縮放為全頻道參與](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/scaling-orchestration-to-omnichannel-engagement/introduction){target="_blank"}
+    + [Adobe Journey Optimizer中適用於Web體驗的AI支援決策(2026)](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/ai-powered-decisioning-for-web-experiences/introduction){target="_blank"}
 + 即時工作階段和深入探討 {#live-sessions-and-deep-dives}
   + [Experience League LIVE 節目錄影](/help/_ajo-main/experience-league-live-show-recordings.md)

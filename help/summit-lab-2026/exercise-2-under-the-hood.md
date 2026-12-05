@@ -1,11 +1,11 @@
 ---
 title: 深入瞭解 — 優惠、集合和決定規則
-description: 探索如何在Adobe Journey Optimizer Decisioning中設定優惠方案、集合和適用性規則，以控制哪些客戶符合哪個產品優惠方案的資格。
+description: 探索優惠方案、集合和適用性規則在Adobe Journey Optimizer Decisioning中如何判斷哪些客戶符合產品優惠方案的資格。
 feature: Decisioning
-role: User
-level: Beginner, Intermediate
-doc-type: Tutorial
-duration: 567
+role: Developer, User
+level: Intermediate
+doc-type: Technical Video
+duration: 568
 last-substantial-update: '2026-05-12T00:00:00.000Z'
 jira: KT-21209
 index: false
@@ -33,9 +33,9 @@ level_v2:
     internal-label: Intermediate
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
-source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
+source-git-commit: 76e8e9b0f67ec3b03a23434484093d47397e1f72
 workflow-type: tm+mt
-source-wordcount: '64'
+source-wordcount: '60'
 ht-degree: 0%
 ---
 
