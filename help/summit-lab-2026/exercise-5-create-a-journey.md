@@ -36,4 +36,4 @@ ht-degree: 0%
 
 在本練習中，您會在SMS選件傳送的行為觸發歷程中重複使用選擇策略。
 
->[!VIDEO](https://video.tv.adobe.com/v/3509233/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3509243/?captions=chi_hant&learn=on&enablevpops)
