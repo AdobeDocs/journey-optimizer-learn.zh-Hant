@@ -1,6 +1,6 @@
 ---
 title: 瞭解忠誠度挑戰概念
-description: 瞭解Journey Optimizer Loyalty背後的核心概念和辭彙。 您會瞭解忠誠度挑戰的成因（挑戰、工作和獎勵），以及各個部分如何組合，因此在下個單元中建構之前，您會擁有所需的思維模式。
+description: 瞭解 Journey Optimizer Loyalty 背後的核心概念和辭彙。您將瞭解構成忠誠度挑戰的元素 (挑戰、工作和獎勵) 以及各部分如何搭配運作，讓您在下個單元開始建置前具備所需的概念模型。
 role: Admin, User
 level: Beginner
 doc-type: Slideshow
@@ -20,14 +20,14 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '90'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # 瞭解忠誠度挑戰概念
 
-瞭解Journey Optimizer Loyalty背後的核心概念和辭彙。 您會瞭解如何構成忠誠度挑戰，以及各個部分如何相互配合，因此在下一單元中建立模型之前，請先擁有所需的思維模式。
+瞭解 Journey Optimizer Loyalty 背後的核心概念和辭彙。您將瞭解忠誠度挑戰的組成要素，以及各個部分如何相互配合，讓您在下一個單元建立忠誠度挑戰之前，具備所需的思維架構。
 
 >[!SLIDE](understand-loyalty-challenge-concepts)
 

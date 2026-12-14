@@ -1,6 +1,6 @@
 ---
-title: 使用見解儀表板分析熟客績效
-description: 探索「忠誠度深入分析」儀表板，其中AI產生的深入分析會呈現重大變更，並依KPI排定結果的優先順序。
+title: 使用深入分析儀表板分析忠誠度績效
+description: 探索「忠誠度洞察」儀表板，其中 AI 產生的洞察會呈現重大變更，並依 KPI 排定結果的優先順序。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -17,13 +17,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '48'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# 使用見解儀表板分析熟客績效
+# 使用深入分析儀表板分析忠誠度績效
 
-探索「忠誠度深入分析」儀表板，其中AI產生的深入分析會呈現重大變更，並依KPI排定結果的優先順序。
+探索「忠誠度洞察」儀表板，其中 AI 產生的洞察會呈現重大變更，並依 KPI 排定結果的優先順序。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3502413/?learn=on&enablevpops)

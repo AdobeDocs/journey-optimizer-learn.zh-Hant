@@ -1,6 +1,6 @@
 ---
 title: 發佈挑戰並產生歷程
-description: 瞭解如何發佈挑戰並自動產生歷程。 探索如何將挑戰通訊轉換為歷程協調、檢閱產生的歷程結構，並使用其他條件、決策或最佳化邏輯來自訂它。
+description: 瞭解如何發佈挑戰並自動產生歷程。探索如何將挑戰通訊轉換為歷程協調、檢閱產生的歷程結構，並使用其他條件、決策或最佳化邏輯來自訂該結構。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -28,15 +28,13 @@ topic_v2:
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 84
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '84'
+ht-degree: 100%
 ---
-
 
 # 發佈挑戰並產生歷程
 
-瞭解如何發佈挑戰並自動產生歷程。 探索如何將挑戰通訊轉換為歷程協調、檢閱產生的歷程結構，並使用其他條件、決策或最佳化邏輯來自訂它。
+瞭解如何發佈挑戰並自動產生歷程。探索如何將挑戰通訊轉換為歷程協調、檢閱產生的歷程結構，並使用其他條件、決策或最佳化邏輯來自訂該結構。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3498586/?captions=chi_hant&learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
 title: 建立您的忠誠度挑戰任務
-description: 瞭解如何使用購買、支出和自訂事件活動（包括適用性規則、排除和可重複使用的任務範本），建立及設定忠誠度挑戰任務。
+description: 瞭解如何使用購買、支出和自訂事件活動 (包括適用性規則、排除項目和可重複使用的任務範本)，建立及設定忠誠度挑戰任務。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 60
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '60'
+ht-degree: 100%
 ---
-
 
 # 建立您的忠誠度挑戰任務
 
-瞭解如何使用購買、支出和自訂事件活動（包括適用性規則、排除和可重複使用的任務範本），建立及設定忠誠度挑戰任務。
+瞭解如何使用購買、支出和自訂事件活動 (包括適用性規則、排除項目和可重複使用的任務範本)，建立及設定忠誠度挑戰任務。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496451/?captions=chi_hant&learn=on&enablevpops)

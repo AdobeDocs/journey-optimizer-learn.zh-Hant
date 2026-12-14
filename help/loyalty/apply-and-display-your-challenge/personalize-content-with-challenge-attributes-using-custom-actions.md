@@ -32,12 +32,10 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: b812dd2c5228314771c572a184ae396aa400d524
-workflow-type: tm+mt
-source-wordcount: 76
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '76'
+ht-degree: 100%
 ---
-
 
 # 使用自訂動作利用挑戰屬性個人化內容
 

@@ -1,6 +1,6 @@
 ---
 title: 角色和使用者介面
-description: 在建立您的第一個使用案例之前，瞭解如何導覽Adobe Journey Optimizer、瞭解使用者角色，以及尋找您工作區的工具和設定。
+description: 在建立您的第一個使用案例之前，瞭解如何導覽 Adobe Journey Optimizer、瞭解使用者角色，以及尋找您工作區的工具和設定。
 feature: Get Started, Access Management
 topic: Administration
 role: Admin, Developer, User
@@ -24,13 +24,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 71ab3fccd68cf11ccc392533220ce455e302fb66
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '74'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # 角色和使用者介面
 
-瞭解如何導覽Adobe Journey Optimizer、瞭解四個主要使用者角色，並尋找與您的角色相關的工具和設定。 在建置您的第一個使用案例之前，探索組織、沙箱和許可權如何塑造您的工作區。
+瞭解如何導覽 Adobe Journey Optimizer、瞭解四個主要使用者角色，並尋找與您的角色相關的工具和設定。在建立您的第一個使用案例之前，探索組織、沙箱和權限如何塑造您的工作區。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3508516?captions=chi_hant&learn=on){transcript=true}

@@ -1,6 +1,6 @@
 ---
 title: 連線並對應忠誠度資料
-description: 瞭解如何在Adobe Experience Platform中設定HTTP API來源連線和資料流程，然後將忠誠度設定檔和事件欄位對應至您的資料集。
+description: 瞭解如何在 Adobe Experience Platform 中設定 HTTP API 來源連線和資料流程，然後將忠誠度輪廓和事件欄位對應至您的資料集。
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # 連線並對應忠誠度資料
 
-瞭解如何建立HTTP API連線和資料流程，然後將傳入的忠誠度設定檔和事件欄位對應到您的資料集。
+瞭解如何建立 HTTP API 連線和資料流程，然後將傳入的忠誠度設定檔和事件欄位對應到您的資料集。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504138/?captions=chi_hant&learn=on)

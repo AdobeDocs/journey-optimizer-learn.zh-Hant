@@ -1,6 +1,6 @@
 ---
 title: 探索忠誠度挑戰的設定選項
-description: 探索支援忠誠度挑戰的設定選項，包括全域設定、報告、獎勵、事件對應、產品詳細目錄和排除。 如需詳細設定指引，請觀看獎勵提供者和事件對應的專屬影片。
+description: 探索支援忠誠度挑戰的設定選項，包括全域設定、報告、獎勵、事件對應、產品詳細目錄和排除項目。如需詳細設定指引，請觀看獎勵提供者和事件對應的專屬影片。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -23,13 +23,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 07cd7b44db7e534b5b7b3cf7b96fe7ce584047c3
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '80'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
 # 探索忠誠度挑戰的設定選項
 
-探索支援忠誠度挑戰的設定選項，包括全域設定、報告、獎勵、事件對應、產品詳細目錄和排除。 如需詳細設定指引，請觀看獎勵提供者和事件對應的專屬影片。
+探索支援忠誠度挑戰的設定選項，包括全域設定、報告、獎勵、事件對應、產品詳細目錄和排除項目。如需詳細設定指引，請觀看獎勵提供者和事件對應的專屬影片。
 
 >[!VIDEO](https://video.tv.adobe.com/v/3504423/?captions=chi_hant&learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: 開始使用Journey Optimizer Loyalty
-description: 瞭解如何加入Adobe Journey Optimizer Loyalty、設定挑戰、套用和顯示挑戰並分析其效能。
+title: 開始使用 Journey Optimizer Loyalty
+description: 瞭解如何加入 Adobe Journey Optimizer Loyalty、設定挑戰、套用和顯示挑戰並分析其效能。
 topic: Get Started
 role: User
 level: Beginner
@@ -34,18 +34,18 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1946'
-ht-degree: 43%
+ht-degree: 100%
 ---
 
-# 開始使用Journey Optimizer Loyalty
+# 開始使用 Journey Optimizer Loyalty
 
-您可以透過忠誠度挑戰建立吸引人、遊戲化的忠誠度方案，推動客戶行為及深化品牌關係。 建立挑戰以獎勵客戶的特定行動，從購買和撰寫評論，到參與社群媒體和反向連結朋友。
+您可以透過忠誠度挑戰建立吸引人、遊戲化的忠誠度方案，推動客戶行為及深化品牌關係。建置挑戰，獎勵客戶採取特定動作，例如購買、撰寫評論、參與社交媒體互動和轉介朋友。
 
-## 熟客率簡介
+## Loyalty 簡介
 
-本節介紹Journey Optimizer Loyalty，涵蓋其內容、在Adobe Journey Optimizer中的地位以及從設定到分析的挑戰生命週期。
+本節介紹 Journey Optimizer Loyalty，涵蓋其內容、在 Adobe Journey Optimizer 中的定位以及從設定到分析的挑戰生命週期。
 
 <!--
 CARDS
@@ -63,8 +63,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/introduction/discover-journey-optimizer-loyalty" title="探索Journey Optimizer Loyalty" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3496460/?captions=chi_hant&format=jpeg&nocache=1789777079801" alt="探索Journey Optimizer Loyalty"
+                    <a href="https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/introduction/discover-journey-optimizer-loyalty" title="探索 Journey Optimizer Loyalty" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3496460/?captions=chi_hant&format=jpeg&nocache=1789777079801" alt="探索 Journey Optimizer Loyalty"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -72,9 +72,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/introduction/discover-journey-optimizer-loyalty" target="_blank" rel="referrer" title="探索Journey Optimizer Loyalty">探索Journey Optimizer Loyalty</a>
+                        <a href="https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/introduction/discover-journey-optimizer-loyalty" target="_blank" rel="referrer" title="探索 Journey Optimizer Loyalty">探索 Journey Optimizer Loyalty</a>
                     </p>
-                    <p class="is-size-6">瞭解Journey Optimizer Loyalty是什麼、它在AJO之下的位置以及挑戰生命週期。</p>
+                    <p class="is-size-6">瞭解 Journey Optimizer Loyalty 是什麼、它在 AJO 之下的位置以及挑戰生命週期。</p>
                 </div>
                 <a href="https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/introduction/discover-journey-optimizer-loyalty" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -97,7 +97,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/introduction/understand-loyalty-challenge-concepts" target="_blank" rel="referrer" title="瞭解忠誠度挑戰概念">瞭解忠誠度挑戰概念</a>
                     </p>
-                    <p class="is-size-6">瞭解Journey Optimizer Loyalty背後的核心概念和辭彙。 您會瞭解忠誠度挑戰的成因（挑戰、工作和獎勵），以及各個部分如何組合，因此在下個單元中建構之前，您會擁有所需的思維模式。</p>
+                    <p class="is-size-6">瞭解 Journey Optimizer Loyalty 背後的核心概念和辭彙。您將瞭解構成忠誠度挑戰的元素 (挑戰、工作和獎勵) 以及各部分如何搭配運作，讓您在下個單元開始建置前具備所需的概念模型。</p>
                 </div>
                 <a href="https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/introduction/understand-loyalty-challenge-concepts" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">了解更多</span>
@@ -108,9 +108,9 @@ CARDS
 </div>
 <!-- END CARDS HTML - DO NOT MODIFY BY HAND -->
 
-## 設定忠誠度
+## 設定 Loyalty
 
-本節說明開始建立挑戰前所需的一次性設定，包括忠誠度資料擷取、績效報告和獎勵提供者。
+本節說明開始建立挑戰前所需的一次性設定，包括忠誠度資料攝取、績效報告和獎勵提供者。
 
 
 <!--
@@ -132,8 +132,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./set-up-loyalty/prepare-loyalty-data-structures.md" title="準備熟客資料結構" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3504147/?captions=chi_hant&format=jpeg" alt="準備熟客資料結構"
+                    <a href="./set-up-loyalty/prepare-loyalty-data-structures.md" title="準備忠誠度資料結構" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3504147/?captions=chi_hant&format=jpeg" alt="準備忠誠度資料結構"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -141,9 +141,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./set-up-loyalty/prepare-loyalty-data-structures.md" target="_blank" rel="referrer" title="準備熟客資料結構">準備熟客資料結構</a>
+                        <a href="./set-up-loyalty/prepare-loyalty-data-structures.md" target="_blank" rel="referrer" title="準備忠誠度資料結構">準備忠誠度資料結構</a>
                     </p>
-                    <p class="is-size-6">瞭解如何在Adobe Experience Platform中建立XDM結構描述和已啟用設定檔的資料集，以接收忠誠會員設定檔資料和忠誠事件資料。</p>
+                    <p class="is-size-6">瞭解如何在 Adobe Experience Platform 中建立 XDM 結構描述和已啟用輪廓的資料集，以接收忠誠度會員輪廓資料和忠誠度事件資料。</p>
                 </div>
                 <a href="./set-up-loyalty/prepare-loyalty-data-structures.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -166,7 +166,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./set-up-loyalty/connect-and-map-loyalty-data.md" target="_blank" rel="referrer" title="連線並對應忠誠度資料">連線並對應忠誠度資料</a>
                     </p>
-                    <p class="is-size-6">瞭解如何在Adobe Experience Platform中設定HTTP API來源連線和資料流程，然後將忠誠度設定檔和事件欄位對應至您的資料集。</p>
+                    <p class="is-size-6">瞭解如何在 Adobe Experience Platform 中設定 HTTP API 來源連線和資料流程，然後將忠誠度輪廓和事件欄位對應至您的資料集。</p>
                 </div>
                 <a href="./set-up-loyalty/connect-and-map-loyalty-data.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -178,8 +178,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./set-up-loyalty/verify-loyalty-data-and-configure-performance-reporting.md" title="驗證忠誠度資料並設定績效報表" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3504129/?captions=chi_hant&format=jpeg" alt="驗證忠誠度資料並設定績效報表"
+                    <a href="./set-up-loyalty/verify-loyalty-data-and-configure-performance-reporting.md" title="驗證忠誠度資料並設定績效報告" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3504129/?captions=chi_hant&format=jpeg" alt="驗證忠誠度資料並設定績效報告"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -187,9 +187,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./set-up-loyalty/verify-loyalty-data-and-configure-performance-reporting.md" target="_blank" rel="referrer" title="驗證忠誠度資料並設定績效報表">驗證忠誠度資料並設定績效報告</a>
+                        <a href="./set-up-loyalty/verify-loyalty-data-and-configure-performance-reporting.md" target="_blank" rel="referrer" title="驗證忠誠度資料並設定績效報告">驗證忠誠度資料並設定績效報告</a>
                     </p>
-                    <p class="is-size-6">瞭解如何測試忠誠度設定檔和事件資料擷取、驗證資料集和統一的客戶設定檔，以及設定忠誠度績效設定。</p>
+                    <p class="is-size-6">瞭解如何測試忠誠度輪廓和事件資料攝取、驗證資料集和統一的客戶輪廓，以及設定忠誠度績效設定。</p>
                 </div>
                 <a href="./set-up-loyalty/verify-loyalty-data-and-configure-performance-reporting.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -210,9 +210,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./set-up-loyalty/set-up-a-loyalty-reward-provider.md" target="_blank" rel="referrer" title="設定忠誠度獎勵提供者">設定忠誠獎勵提供者</a>
+                        <a href="./set-up-loyalty/set-up-a-loyalty-reward-provider.md" target="_blank" rel="referrer" title="設定忠誠度獎勵提供者">設定忠誠度獎勵提供者</a>
                     </p>
-                    <p class="is-size-6">瞭解如何設定獎勵提供者、建立獎勵定義及設定獎勵裝載，以便Adobe Journey Optimizer可透過您的外部獎勵系統發出忠誠度獎勵。</p>
+                    <p class="is-size-6">瞭解如何設定獎勵提供者、建立獎勵定義及設定獎勵承載，以便 Adobe Journey Optimizer 可透過您的外部獎勵系統發出忠誠度獎勵。</p>
                 </div>
                 <a href="./set-up-loyalty/set-up-a-loyalty-reward-provider.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -225,7 +225,7 @@ CARDS
 
 ## 設定您的挑戰
 
-本節將逐步引導您建立和設定端對端的忠誠度挑戰，包括其型別、結構和排程、任務和獎勵。
+本節將逐步引導您建立和設定端對端的忠誠度挑戰，包括其類型、結構和排程、任務和獎勵。
 
 
 <!--
@@ -258,7 +258,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./configure-your-challenge/set-up-a-loyalty-challenge.md" target="_blank" rel="referrer" title="設定忠誠度挑戰">設定忠誠度挑戰</a>
                     </p>
-                    <p class="is-size-6">瞭解如何選取正確的挑戰型別、設定對象和時程表、定義參與規則，並控制如何追蹤和獎勵進度，以設定忠誠度挑戰。</p>
+                    <p class="is-size-6">瞭解如何選取正確的挑戰類型、設定客群和時程表、定義參與規則，並控制如何追蹤和獎勵進度，以設定忠誠度挑戰。</p>
                 </div>
                 <a href="./configure-your-challenge/set-up-a-loyalty-challenge.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -279,9 +279,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./configure-your-challenge/create-tasks.md" target="_blank" rel="referrer" title="建立您的忠誠度挑戰任務">為您的熟客方案挑戰建立任務</a>
+                        <a href="./configure-your-challenge/create-tasks.md" target="_blank" rel="referrer" title="建立您的忠誠度挑戰任務">建立您的忠誠度挑戰任務</a>
                     </p>
-                    <p class="is-size-6">瞭解如何設定任務：購買和支出、數量、合格專案和排除專案，以及重複使用。</p>
+                    <p class="is-size-6">瞭解如何設定任務：購買與支出、數量、合格項目與排除項目，以及重複使用。</p>
                 </div>
                 <a href="./configure-your-challenge/create-tasks.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -304,7 +304,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./configure-your-challenge/configure-rewards.md" target="_blank" rel="referrer" title="設定獎勵">設定獎勵</a>
                     </p>
-                    <p class="is-size-6">瞭解如何設定獎勵：提供者、里程碑與完成傳遞、獎勵型別與優惠券。</p>
+                    <p class="is-size-6">瞭解如何設定獎勵：提供者、里程碑與完成傳遞、獎勵類型與優惠券。</p>
                 </div>
                 <a href="./configure-your-challenge/configure-rewards.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -316,8 +316,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./configure-your-challenge/create-a-challenge-and-get-insights-with-cx-enterprise-coworker.md" title="使用CX Enterprise Coworker建立忠誠度挑戰並呈現深入分析" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3496547/?captions=chi_hant&format=jpeg&nocache=1789777080693" alt="使用CX Enterprise Coworker建立忠誠度挑戰並呈現深入分析"
+                    <a href="./configure-your-challenge/create-a-challenge-and-get-insights-with-cx-enterprise-coworker.md" title="使用 CX Enterprise Coworker 建立忠誠度挑戰並顯示深入分析" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3496547/?captions=chi_hant&format=jpeg&nocache=1789777080693" alt="使用 CX Enterprise Coworker 建立忠誠度挑戰並顯示深入分析"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -325,9 +325,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./configure-your-challenge/create-a-challenge-and-get-insights-with-cx-enterprise-coworker.md" target="_blank" rel="referrer" title="使用CX Enterprise Coworker建立忠誠度挑戰並呈現深入分析">使用CX Enterprise Coworker建立忠誠度挑戰並呈現深入分析</a>
+                        <a href="./configure-your-challenge/create-a-challenge-and-get-insights-with-cx-enterprise-coworker.md" target="_blank" rel="referrer" title="使用 CX Enterprise Coworker 建立忠誠度挑戰並顯示深入分析">使用 CX Enterprise Coworker 建立忠誠度挑戰並顯示深入分析</a>
                     </p>
-                    <p class="is-size-6">瞭解如何使用CX Enterprise Coworker使用自然語言來建立、設定和啟動忠誠度挑戰，包括受眾、獎勵、時間表和自動化歷程設定。</p>
+                    <p class="is-size-6">瞭解如何使用 CX Enterprise Coworker 以自然語言來建立、設定和啟動忠誠度挑戰，包括客群、獎勵、時間表和自動化歷程設定。</p>
                 </div>
                 <a href="./configure-your-challenge/create-a-challenge-and-get-insights-with-cx-enterprise-coworker.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -340,7 +340,7 @@ CARDS
 
 ## 套用並顯示您的挑戰
 
-本節說明如何使用內容卡和程式碼型體驗來向客戶挑戰。
+本節說明如何使用內容卡和程式碼型體驗向客戶推出挑戰。
 
 <!--
 CARDS
@@ -394,9 +394,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./apply-and-display-your-challenge/display-challenge-content-using-code-based-experience-channel.md" target="_blank" rel="referrer" title="使用程式碼型體驗管道顯示挑戰內容">使用程式碼式體驗通道顯示挑戰內容</a>
+                        <a href="./apply-and-display-your-challenge/display-challenge-content-using-code-based-experience-channel.md" target="_blank" rel="referrer" title="使用程式碼型體驗管道顯示挑戰內容">使用程式碼型體驗管道顯示挑戰內容</a>
                     </p>
-                    <p class="is-size-6">瞭解如何使用程式碼型體驗來促進忠誠度挑戰、顯示挑戰進度，以及使用HTML或JSON在應用程式內提供個人化內容。</p>
+                    <p class="is-size-6">瞭解如何使用程式碼型體驗來促進忠誠度挑戰、顯示挑戰進度，以及使用 HTML 或 JSON 在應用程式內提供個人化內容。</p>
                 </div>
                 <a href="./apply-and-display-your-challenge/display-challenge-content-using-code-based-experience-channel.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -440,7 +440,7 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./apply-and-display-your-challenge/set-up-lifecycle-messaging-for-your-challenge.md" target="_blank" rel="referrer" title="針對您的挑戰設定生命週期訊息">設定您挑戰的生命週期訊息</a>
+                        <a href="./apply-and-display-your-challenge/set-up-lifecycle-messaging-for-your-challenge.md" target="_blank" rel="referrer" title="針對您的挑戰設定生命週期訊息">針對您的挑戰設定生命週期訊息</a>
                     </p>
                     <p class="is-size-6">瞭解如何針對忠誠度挑戰的每個階段設定多管道訊息，從邀請和參與訊息到完成和獎勵通知。</p>
                 </div>
@@ -465,7 +465,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./apply-and-display-your-challenge/publish-a-challenge-and-generate-a-journey.md" target="_blank" rel="referrer" title="發佈挑戰並產生歷程">發佈挑戰並產生歷程</a>
                     </p>
-                    <p class="is-size-6">瞭解如何發佈挑戰並自動產生歷程。 探索如何將挑戰通訊轉換為歷程協調、檢閱產生的歷程結構，並使用其他條件、決策或最佳化邏輯來自訂它。</p>
+                    <p class="is-size-6">瞭解如何發佈挑戰並自動產生歷程。探索如何將挑戰通訊轉換為歷程協調、檢閱產生的歷程結構，並使用其他條件、決策或最佳化邏輯來自訂該結構。</p>
                 </div>
                 <a href="./apply-and-display-your-challenge/publish-a-challenge-and-generate-a-journey.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -506,7 +506,7 @@ CARDS
                     <p class="headline is-size-6 has-text-weight-bold">
                         <a href="./analyze-and-report/measure-performance-with-challenge-reports.md" target="_blank" rel="referrer" title="使用挑戰報告測量挑戰效能">使用挑戰報告測量挑戰效能</a>
                     </p>
-                    <p class="is-size-6">瞭解如何使用挑戰報表和績效儀表板來測量參與率、完成率、收入歸因和整體忠誠計畫績效。</p>
+                    <p class="is-size-6">瞭解如何使用挑戰報告和績效儀表板來測量參與率、完成率、收入歸因和整體忠誠度計畫績效。</p>
                 </div>
                 <a href="./analyze-and-report/measure-performance-with-challenge-reports.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
@@ -518,8 +518,8 @@ CARDS
         <div class="card" style="height: 100%; display: flex; flex-direction: column; height: 100%;">
             <div class="card-image">
                 <figure class="image x-is-16by9">
-                    <a href="./analyze-and-report/analyze-loyalty-performance-using-loyalty-insights-dashboard.md" title="使用見解儀表板分析熟客績效" target="_blank" rel="referrer">
-                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3502413/?format=jpeg&nocache=1789777081452" alt="使用見解儀表板分析熟客績效"
+                    <a href="./analyze-and-report/analyze-loyalty-performance-using-loyalty-insights-dashboard.md" title="使用深入分析儀表板分析忠誠度績效" target="_blank" rel="referrer">
+                        <img class="is-bordered-r-small" src="https://video.tv.adobe.com/v/3502413/?format=jpeg&nocache=1789777081452" alt="使用深入分析儀表板分析忠誠度績效"
                              style="width: 100%; aspect-ratio: 16 / 9; object-fit: cover; overflow: hidden; display: block; margin: auto;">
                     </a>
                 </figure>
@@ -527,9 +527,9 @@ CARDS
             <div class="card-content is-padded-small" style="display: flex; flex-direction: column; flex-grow: 1; justify-content: space-between;">
                 <div class="top-card-content">
                     <p class="headline is-size-6 has-text-weight-bold">
-                        <a href="./analyze-and-report/analyze-loyalty-performance-using-loyalty-insights-dashboard.md" target="_blank" rel="referrer" title="使用見解儀表板分析熟客績效">使用見解儀表板分析熟客績效</a>
+                        <a href="./analyze-and-report/analyze-loyalty-performance-using-loyalty-insights-dashboard.md" target="_blank" rel="referrer" title="使用深入分析儀表板分析忠誠度績效">使用深入分析儀表板分析忠誠度績效</a>
                     </p>
-                    <p class="is-size-6">探索「忠誠度深入分析」儀表板，瞭解AI產生的深入分析如何協助您識別忠誠度計畫績效的重大變更、根據業務KPI排定結果的優先順序，以及對最重要的量度採取行動。</p>
+                    <p class="is-size-6">探索「忠誠度深入分析」儀表板，瞭解 AI 產生的深入分析如何協助您識別忠誠度計畫績效的重大變更、根據業務 KPI 排定結果的優先順序，以及對最重要的量度採取行動。</p>
                 </div>
                 <a href="./analyze-and-report/analyze-loyalty-performance-using-loyalty-insights-dashboard.md" target="_blank" rel="referrer" class="spectrum-Button spectrum-Button--outline spectrum-Button--primary spectrum-Button--sizeM" style="align-self: flex-start; margin-top: 1rem;">
                     <span class="spectrum-Button-label has-no-wrap has-text-weight-bold">觀看</span>
