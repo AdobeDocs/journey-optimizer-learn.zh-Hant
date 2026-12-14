@@ -1,6 +1,6 @@
 ---
-title: 準備熟客資料結構
-description: 瞭解如何在Adobe Experience Platform中建立XDM結構描述和已啟用設定檔的資料集，以接收忠誠會員設定檔資料和忠誠事件資料。
+title: 準備忠誠度資料結構
+description: 瞭解如何在 Adobe Experience Platform 中建立 XDM 結構描述和已啟用輪廓的資料集，以接收忠誠度會員輪廓資料和忠誠度事件資料。
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: a07c147cfaeb33372c1626a2c23b54c77c28f637
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '56'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# 準備熟客資料結構
+# 準備忠誠度資料結構
 
-瞭解如何設定在Adobe Experience Platform中接收忠誠度會員和事件資料所需的XDM結構描述和已啟用設定檔的資料集。
+瞭解如何設定在 Adobe Experience Platform 中接收忠誠度會員和事件資料所需的 XDM 結構描述和已啟用的資料集。
 
->[!VIDEO](https://video.tv.adobe.com/v/3504147/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)

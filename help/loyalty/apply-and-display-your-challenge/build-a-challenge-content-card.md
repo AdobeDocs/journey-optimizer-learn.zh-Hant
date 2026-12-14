@@ -1,6 +1,6 @@
 ---
 title: 建立挑戰內容卡
-description: 瞭解如何使用預先建立的範本、影像、按鈕和應用程式設定來建立挑戰內容卡，以促進忠誠度挑戰並在您的應用程式中顯示參與者進度。
+description: 瞭解如何使用預先建立的範本、影像、按鈕和應用程式設定來建立挑戰內容卡片，以促進忠誠度挑戰並在您的應用程式中顯示參與者進度。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -27,15 +27,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 64
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '64'
+ht-degree: 100%
 ---
-
 
 # 建立挑戰內容卡
 
-瞭解如何使用預先建立的範本、影像、按鈕和應用程式設定來建立挑戰內容卡，以促進忠誠度挑戰並在您的應用程式中顯示參與者進度。
+瞭解如何使用預先建立的範本、影像、按鈕和應用程式設定來建立挑戰內容卡片，以促進忠誠度挑戰並在您的應用程式中顯示參與者進度。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496538/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496529/?learn=on&enablevpops)

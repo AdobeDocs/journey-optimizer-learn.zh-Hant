@@ -1,6 +1,6 @@
 ---
 title: 設定報告資料來源
-description: 此步驟涉及在Adobe Experience Platform中設定必要的資料來源，以啟用選件曝光次數和點按互動的相關報表。 用於擷取這些事件的資料集必須根據包含網站詳細資料欄位群組的結構描述，以支援報告功能。
+description: 此步驟涉及在 Adobe Experience Platform 中設定必要的資料來源，以啟用產品建議曝光次數和點按互動的報告功能。用於擷取這些事件的資料集必須根據包含網站詳細資料欄位群組的結構描述，以支援報告功能。
 feature: Decisioning
 role: User
 level: Beginner
@@ -25,15 +25,15 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '94'
-ht-degree: 0%
+ht-degree: 100%
 ---
 # 設定報告資料來源
 
-開始進行Adobe Journey Optimizer Offer Decisioning的報告設定
+若要開始進行 Adobe Journey Optimizer Offer Decisioning 的報告設定
 
-- 登入&#x200B;_&#x200B;**Journey Optimizer**&#x200B;_
+- 登入 _**Journey Optimizer**_
 
-- 瀏覽至&#x200B;_&#x200B;**管理 — >設定 — >報告 — >管理 — >新增資料集**&#x200B;_
-- 選取&#x200B;_&#x200B;**Weather-schema-dataset**&#x200B;_，此資料集儲存了先前教學課程中產生的選件曝光次數和點按事件。
+- 瀏覽至 _**管理 -> 設定 -> 報告 -> 管理 -> 新增資料集**_
+- 選取 _**Weather-schema-dataset**_，其儲存先前教學課程中所產生的產品建議曝光次數和點按事件。

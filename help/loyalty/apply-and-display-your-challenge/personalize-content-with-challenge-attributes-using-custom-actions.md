@@ -32,15 +32,13 @@ topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
 source-git-commit: b812dd2c5228314771c572a184ae396aa400d524
-workflow-type: tm+mt
-source-wordcount: 76
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '76'
+ht-degree: 100%
 ---
-
 
 # 使用自訂動作利用挑戰屬性個人化內容
 
 瞭解如何使用自訂動作擷取挑戰資料，並用於根據每位成員的挑戰進度和獎勵，動態地個人化內容卡和程式碼型體驗。
 
->[!VIDEO](https://video.tv.adobe.com/v/3503393/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3503375/?learn=on&enablevpops)

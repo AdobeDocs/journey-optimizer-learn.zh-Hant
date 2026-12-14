@@ -1,6 +1,6 @@
 ---
-title: 對透過AJO Decisioning提供的Adobe Journey Optimizer (AJO)優惠實作頻率上限
-description: 本教學課程透過對使用Adobe Journey Optimizer Decisioning提供的選件啟用頻率上限，來擴充現有的AJO (AJO)實作。 它概述如何擷取用於頻率上限的曝光和互動事件。
+title: 對透過 AJO Decisioning 提供的 Adobe Journey Optimizer (AJO) 產品建議實作頻率上限
+description: 本教學課程透過對使用 AJO Decisioning 提供的產品建議啟用頻率上限，來擴充現有的 Adobe Journey Optimizer (AJO) 實作。它概述如何擷取用於頻率上限的曝光和互動事件。
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,23 +24,23 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '214'
-ht-degree: 7%
+ht-degree: 100%
 ---
-# 對透過AJO Decisioning提供的Adobe Journey Optimizer (AJO)優惠實作頻率上限
+# 對透過 AJO Decisioning 提供的 Adobe Journey Optimizer (AJO) 產品建議實作頻率上限
 
-本教學課程示範如何對Adobe Journey Optimizer中的優惠方案套用頻率限定，以控制使用者隨時間看到相同優惠方案的頻率。
+本教學課程示範如何對 Adobe Journey Optimizer 中的產品建議套用頻率上限，以控制使用者隨時間看到相同產品建議的頻率。
 
-本教學課程假設您已依照根據天氣條件個人化優惠方案的[教學課程，設定AJO行銷活動](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction)
+本教學課程假設您已依照[根據天氣條件個人化產品建議的教學課程](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction)設定 AJO 行銷活動
 
-透過Adobe Web SDK擷取decisioning.propositionDisplay和decisioning.propositionInteract事件，並將這些事件對應至Adobe Experience Platform (AEP)中的XDM結構，Adobe Journey Optimizer可以準確地追蹤優惠閱聽和互動，並啟用頻率上限來限制向使用者顯示優惠的頻率。
+透過 Adobe Web SDK 擷取 decisioning.propositionDisplay 和 decisioning.propositionInteract 事件，並將這些事件對應至 Adobe Experience Platform (AEP) 中的 XDM 結構描述，Adobe Journey Optimizer 可以準確地追蹤產品建議曝光和互動，並啟用頻率上限來限制向使用者顯示產品建議的頻率。
 
 ## 本教學課程的先決條件
 
-繼續之前，請確定您使用決策的Adobe Journey Optimizer行銷活動有效，且正在主動提供選件至網頁表面。
+繼續之前，請確定您擁有使用 Decisioning 且正在主動向網頁介面提供產品建議的有效 Adobe Journey Optimizer 行銷活動。
 
-本教學課程假設選件傳送已正常運作，並專注於設定和驗證頻率上限行為。
+本教學課程假設產品建議傳遞已正常運作，並專注於設定和驗證頻率上限行為。
 
 
 

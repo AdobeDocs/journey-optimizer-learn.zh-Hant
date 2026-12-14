@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 52
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '52'
+ht-degree: 100%
 ---
-
 
 # 針對您的挑戰設定生命週期訊息
 
 瞭解如何針對忠誠度挑戰的每個階段設定多管道訊息，從邀請和參與訊息到完成和獎勵通知。
 
->[!VIDEO](https://video.tv.adobe.com/v/3497464/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497455/?learn=on&enablevpops)

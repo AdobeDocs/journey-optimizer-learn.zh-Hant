@@ -1,6 +1,6 @@
 ---
-title: 探索Journey Optimizer忠誠度
-description: 瞭解如何使用Adobe Journey Optimizer Loyalty，透過AI支援的深入分析、最適化gamification，以及可促進參與和忠誠度結果的統一客戶設定檔，將忠誠度資料轉換為個人化體驗。
+title: 探索 Journey Optimizer Loyalty
+description: 瞭解如何使用 Adobe Journey Optimizer Loyalty，透過 AI 支援的深入分析、自適應遊戲化，以及可促進參與和忠誠度結果的統一客戶輪廓，將忠誠度資料轉換為個人化體驗。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 70
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '70'
+ht-degree: 100%
 ---
 
+# 探索 Journey Optimizer Loyalty
 
-# 探索Journey Optimizer忠誠度
+瞭解如何使用 Adobe Journey Optimizer Loyalty，透過 AI 支援的深入分析、自適應遊戲化，以及可促進參與和忠誠度結果的統一客戶輪廓，將忠誠度資料轉換為個人化體驗。
 
-瞭解如何使用Adobe Journey Optimizer Loyalty，透過AI支援的深入分析、最適化gamification，以及可促進參與和忠誠度結果的統一客戶設定檔，將忠誠度資料轉換為個人化體驗。
-
->[!VIDEO](https://video.tv.adobe.com/v/3496460/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496441/?learn=on&enablevpops)

@@ -1,6 +1,6 @@
 ---
-title: 使用CX Enterprise Coworker建立忠誠度挑戰並呈現深入分析
-description: 瞭解如何使用CX Enterprise Coworker在Adobe Journey Optimizer中建立並推出忠誠度挑戰。
+title: 使用 CX Enterprise Coworker 建立忠誠度挑戰並顯示深入分析
+description: 瞭解如何使用 CX Enterprise Coworker 在 Adobe Journey Optimizer 中建立並推出忠誠度挑戰。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -30,13 +30,13 @@ topic_v2:
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
 source-git-commit: 6b3d2ad0ea5d8f185d6c8482e2f4f92f4bb75ded
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# 使用CX Enterprise Coworker建立忠誠度挑戰並呈現深入分析
+# 使用 CX Enterprise Coworker 建立忠誠度挑戰並顯示深入分析
 
-使用直白語言提示來建立、設定和啟動CX Enterprise Coworker的忠誠度挑戰。 在此影片中，瞭解如何設定對象、獎勵和排程、自動化歷程設定，以及檢閱挑戰見解。
+使用直白語言提示，透過 CX Enterprise Coworker 來建立、設定和推出忠誠度挑戰。在此影片中，瞭解如何設定客群、獎勵和排程、自動化歷程設定，以及檢閱挑戰深入分析。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496547/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)

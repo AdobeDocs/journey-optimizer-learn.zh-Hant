@@ -1,6 +1,6 @@
 ---
 title: 使用挑戰報告測量挑戰效能
-description: 使用挑戰報告和儀表板來測量忠誠計畫的參與率、完成率和收入。
+description: 使用挑戰報告和儀表板來測量忠誠度計畫的參與率、完成率和收入。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 6494b51da77e23e184d33e235fd612700b2a801d
-workflow-type: tm+mt
-source-wordcount: 44
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '44'
+ht-degree: 100%
 ---
-
 
 # 使用挑戰報告測量挑戰效能
 
-使用挑戰報告和儀表板來測量忠誠計畫的參與率、完成率和收入。
+使用挑戰報告和儀表板來測量忠誠度計畫的參與率、完成率和收入。
 
->[!VIDEO](https://video.tv.adobe.com/v/3497568/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3497534/?learn=on&enablevpops)

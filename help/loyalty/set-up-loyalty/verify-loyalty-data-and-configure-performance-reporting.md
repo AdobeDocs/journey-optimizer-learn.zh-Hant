@@ -1,6 +1,6 @@
 ---
-title: 驗證忠誠度資料並設定績效報表
-description: 瞭解如何測試忠誠度設定檔和事件資料擷取、驗證資料集和統一的客戶設定檔，以及設定忠誠度績效設定。
+title: 驗證忠誠度資料並設定績效報告
+description: 瞭解如何測試忠誠度輪廓和事件資料攝取、驗證資料集和統一的客戶輪廓，以及設定忠誠度績效設定。
 role: Admin, Developer
 level: Beginner
 doc-type: Feature Video
@@ -25,13 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: c6d18e0a5cc1f80affb52852be6d7fcc6c832fe1
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '72'
-ht-degree: 0%
+ht-degree: 100%
 ---
 
-# 驗證忠誠度資料並設定績效報表
+# 驗證忠誠度資料並設定績效報告
 
-瞭解如何將範例忠誠度設定檔和事件資料傳送至Adobe Experience Platform，確認其出現在資料集和統一客戶設定檔中，然後選取資料集並在忠誠度績效設定中排定KPI的優先順序。
+瞭解如何將範例忠誠度輪廓和事件資料傳送至 Adobe Experience Platform，確認其出現在資料集和統一客戶輪廓中，然後選取資料集並在忠誠度績效設定中排定 KPI 的優先順序。
 
->[!VIDEO](https://video.tv.adobe.com/v/3504129/?captions=chi_hant&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504119/?learn=on)

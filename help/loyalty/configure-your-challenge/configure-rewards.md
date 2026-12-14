@@ -1,6 +1,6 @@
 ---
 title: 設定獎勵
-description: 瞭解如何透過選擇獎勵型別、定義傳送方法以及在關鍵里程碑或挑戰完成時獎勵參與者來設定挑戰獎勵。
+description: 瞭解如何透過選取獎勵類型、定義傳遞方法，以及在關鍵里程碑或挑戰完成時獎勵參與者，來設定挑戰獎勵。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 50
-ht-degree: 8%
-
+workflow-type: ht
+source-wordcount: '50'
+ht-degree: 100%
 ---
-
 
 # 設定獎勵
 
-瞭解如何透過選擇獎勵型別、定義傳送方法以及在關鍵里程碑或挑戰完成時獎勵參與者來設定挑戰獎勵。
+瞭解如何透過選取獎勵類型、定義傳遞方法，以及在關鍵里程碑或挑戰完成時獎勵參與者，來設定挑戰獎勵。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496490/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496481/?learn=on&enablevpops)

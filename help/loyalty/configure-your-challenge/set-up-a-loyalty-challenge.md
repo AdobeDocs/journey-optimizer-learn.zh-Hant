@@ -1,6 +1,6 @@
 ---
 title: 設定忠誠度挑戰
-description: 瞭解如何選取正確的挑戰型別、設定對象和時程表、定義參與規則，並控制如何追蹤和獎勵進度，以設定忠誠度挑戰。
+description: 瞭解如何選取正確的挑戰類型、設定客群和時程表、定義參與規則，並控制如何追蹤和獎勵進度，以設定忠誠度挑戰。
 role: User
 level: Beginner
 doc-type: Feature Video
@@ -25,15 +25,13 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: b37854eacf05b80bcb24c94fe9248cfe18c7ac02
-workflow-type: tm+mt
-source-wordcount: 68
-ht-degree: 0%
-
+workflow-type: ht
+source-wordcount: '68'
+ht-degree: 100%
 ---
-
 
 # 設定忠誠度挑戰
 
-瞭解如何選取正確的挑戰型別、設定對象和時程表、定義參與規則，並控制如何追蹤和獎勵進度，以設定忠誠度挑戰。
+瞭解如何選取正確的挑戰類型、設定客群和時程表、定義參與規則，並控制如何追蹤和獎勵進度，以設定忠誠度挑戰。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496480/?captions=chi_hant&learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496471/?learn=on&enablevpops)

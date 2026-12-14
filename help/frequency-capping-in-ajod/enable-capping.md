@@ -1,6 +1,6 @@
 ---
-title: 為AJO行銷活動啟用頻率限定
-description: Adobe Journey Optimizer中的頻率上限會套用至個別優惠方案層級，而且有賴擷取優惠方案曝光次數和點選事件。 這需要使用Adobe Web SDK來追蹤decisioning.propositionDisplay和decisioning.propositionInteract事件，並將它們對應到Adobe Experience Platform中更新的XDM體驗事件結構描述。
+title: 為 AJO 行銷活動啟用頻率上限
+description: Adobe Journey Optimizer 中的頻率上限會套用至個別產品建議層級，而且有賴擷取產品建議曝光次數和點選事件。這需要使用 Adobe Web SDK 來追蹤 decisioning.propositionDisplay 和 decisioning.propositionInteract 事件，並將它們對應到 Adobe Experience Platform 中更新的 XDM 體驗事件結構描述。
 feature: Decisioning
 role: User
 level: Beginner
@@ -24,35 +24,35 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: d4f3ee0d644b4f962763e6807f014efe132a9a05
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '230'
-ht-degree: 0%
+ht-degree: 100%
 ---
-# 為AJO行銷活動啟用頻率限定
+# 為 AJO 行銷活動啟用頻率上限
 
-若要套用頻率限定至選件，請完成下列步驟：
+若要對產品建議套用頻率上限，請完成下列步驟：
 
 ## 更新事件結構描述
 
-* 新增欄位群組以更新現有的事件結構，如圖所示
-* ![event-schema](assets/schema.png)
+* 新增欄位群組以更新現有的事件結構描述，如圖所示
+* ![事件結構描述](assets/schema.png)
 
-## 更新優惠方案的頻率限定
+## 更新產品建議的頻率上限
 
 
 * ![產品建議](assets/offer-capping.png)
 
-## 將追蹤權杖新增至選件
+## 將追蹤權杖新增至產品建議
 
-新增遞補優惠以編輯行銷活動中使用的決定原則
-![遞補](assets/fallback.png)
+透過新增後備產品建議來編輯行銷活動中使用的決策原則
+![後備](assets/fallback.png)
 
-若要新增trackingToken和ItemID，請按一下左側導覽的「決定原則」圖示，然後向下展開決定樹狀結構以選取itemID和trackingToken。
+若要新增 trackingToken 和 ItemID，請按一下左側導覽的「決策原則」圖示，然後向下展開決策樹狀結構以選取 itemID 和 trackingToken。
 
-將專案id和追蹤Token新增至包含選件的div，如下所示
+將項目 ID 和追蹤權杖新增至包含產品建議的 div，如下所示
 ![id-and-tracking-token](assets/id-and-tracking-token.png)
 
-這可確保每個演算後的選件都包含資料追蹤代號，這對於精確曝光和點選事件追蹤至關重要。
+這可確保每個呈現的產品建議都包含 data-tracking-token，這對於精確曝光和點選事件追蹤至關重要。
 
 
 啟用修改後的行銷活動。
@@ -60,4 +60,4 @@ ht-degree: 0%
 
 ## 傳送曝光和追蹤事件
 
-修改現有的JavaScript程式碼，以使用Adobe Web SDK擷取優惠閱聽和互動事件並傳送至Adobe Experience Platform。 請參閱此處提供的[範常式式碼。](capture-impression-click-events.md)
+修改現有的 JavaScript 程式碼，以使用 Adobe Web SDK 擷取產品建議曝光和互動事件並傳送至 Adobe Experience Platform。請參閱[此處提供的範例程式碼。](capture-impression-click-events.md)
