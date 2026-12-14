@@ -34,4 +34,4 @@ ht-degree: 100%
 
 瞭解如何使用 Adobe Journey Optimizer Loyalty，透過 AI 支援的深入分析、自適應遊戲化，以及可促進參與和忠誠度結果的統一客戶輪廓，將忠誠度資料轉換為個人化體驗。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496441/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496460/?captions=chi_hant&learn=on&enablevpops)

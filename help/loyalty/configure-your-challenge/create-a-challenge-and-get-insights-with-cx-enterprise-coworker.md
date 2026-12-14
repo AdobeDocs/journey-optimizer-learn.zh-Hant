@@ -39,4 +39,4 @@ ht-degree: 100%
 
 使用直白語言提示，透過 CX Enterprise Coworker 來建立、設定和推出忠誠度挑戰。在此影片中，瞭解如何設定客群、獎勵和排程、自動化歷程設定，以及檢閱挑戰深入分析。
 
->[!VIDEO](https://video.tv.adobe.com/v/3496528/?learn=on&enablevpops)
+>[!VIDEO](https://video.tv.adobe.com/v/3496547/?captions=chi_hant&learn=on&enablevpops)

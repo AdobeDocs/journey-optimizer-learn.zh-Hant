@@ -34,4 +34,4 @@ ht-degree: 100%
 
 瞭解如何設定在 Adobe Experience Platform 中接收忠誠度會員和事件資料所需的 XDM 結構描述和已啟用的資料集。
 
->[!VIDEO](https://video.tv.adobe.com/v/3504120/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3504147/?captions=chi_hant&learn=on)
